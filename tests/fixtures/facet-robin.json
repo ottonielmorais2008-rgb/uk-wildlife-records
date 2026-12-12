@@ -1,0 +1,54 @@
+{
+ "offset": 0,
+ "limit": 0,
+ "endOfRecords": false,
+ "count": 1845334,
+ "results": [],
+ "facets": [
+  {
+   "field": "SPECIES_KEY",
+   "counts": [
+    {
+     "name": "2492462",
+     "count": 1844522
+    },
+    {
+     "name": "9510564",
+     "count": 454
+    },
+    {
+     "name": "5788860",
+     "count": 310
+    },
+    {
+     "name": "2492700",
+     "count": 40
+    },
+    {
+     "name": "2492461",
+     "count": 2
+    },
+    {
+     "name": "7820446",
+     "count": 2
+    },
+    {
+     "name": "2489315",
+     "count": 1
+    },
+    {
+     "name": "2492582",
+     "count": 1
+    },
+    {
+     "name": "2999946",
+     "count": 1
+    },
+    {
+     "name": "8830195",
+     "count": 1
+    }
+   ]
+  }
+ ]
+}
