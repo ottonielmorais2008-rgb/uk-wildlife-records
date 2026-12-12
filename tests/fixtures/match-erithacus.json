@@ -1,0 +1,23 @@
+{
+ "usageKey": 2492462,
+ "scientificName": "Erithacus rubecula (Linnaeus, 1758)",
+ "canonicalName": "Erithacus rubecula",
+ "rank": "SPECIES",
+ "status": "ACCEPTED",
+ "confidence": 99,
+ "matchType": "EXACT",
+ "kingdom": "Animalia",
+ "phylum": "Chordata",
+ "order": "Passeriformes",
+ "family": "Muscicapidae",
+ "genus": "Erithacus",
+ "species": "Erithacus rubecula",
+ "kingdomKey": 1,
+ "phylumKey": 44,
+ "classKey": 212,
+ "orderKey": 729,
+ "familyKey": 9322,
+ "genusKey": 2492460,
+ "speciesKey": 2492462,
+ "class": "Aves"
+}
