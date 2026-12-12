@@ -91,11 +91,12 @@ npm run dev
 - **Map (4, real Leaflet in jsdom):** one circle per record, OpenStreetMap attribution, updating markers, and a popup that shows hostile text as text.
 - **Accessibility (13):** axe-core (WCAG 2.0 and 2.1 A and AA rules plus best practices) in 12 states of the app, with no violations, and a keyboard-only test of search, choosing a species and switching views.
 
+- **Live check:** axe-core (same rule set, including colour contrast) was also run in headless Chrome against the deployed site on 12 December 2026, with the real GBIF API, in **12 states**: the start page, the validation message, species results for "robin", records on the map (100 circles), a record popup open, the list view, after loading 100 more, no matching species, a simulated API error (503), a simulated network failure, a simulated species with no records, and a 375 px mobile width. Result: **0 violations in all 12 states**, and no horizontal scrolling at 375 px. In the map states, axe could not decide colour contrast automatically for some text over the map tiles or below the visible part of the page, and for Leaflet's "+" and "−" zoom buttons (reported as "needs review", not as failures); that was not checked by hand. The same run confirmed live searches: "robin" → European Robin, "hedgehog" → West European Hedgehog, "Erinaceus europaeus" → the same species, and the 2020 onwards filter. In an earlier run, one live GBIF request failed during the "Erinaceus europaeus" search and the app showed its error state as designed; the repeat run was clean.
+
 **Not yet tested:**
 
-- A live accessibility check against the deployed site (to be added).
 - A manual screen-reader pass (for example NVDA or VoiceOver) and a manual keyboard walkthrough of the map itself.
-- Colour contrast inside the unit tests: jsdom has no layout or stylesheet.
+- Colour contrast inside the unit tests: jsdom has no layout or stylesheet, so contrast is only covered by the live check above.
 - Real-device, Safari and Firefox testing.
 
 ## Project layout
